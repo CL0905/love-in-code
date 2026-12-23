@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07050d">
+<title>有一段程式,想請你執行</title>
+<meta name="description" content="按下執行就好。">
+<meta property="og:title" content="有一段程式,想請你執行">
+<meta property="og:description" content="按下執行就好。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://cl0905.github.io/love-in-code/og.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23ff5f8c' d='M16 28C2 18 4 5 11 5c3 0 5 3 5 4 0-1 2-4 5-4 7 0 9 13-5 23z'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro">
+<noscript>請開啟 JavaScript 再執行這段程式。</noscript>
+<main>
+  <section id="stage" aria-label="動畫畫面">
+    <canvas id="gl"></canvas>
+    <div id="hud"><b id="count">0</b> 句我愛你 <b id="langs">0</b> 種語言</div>
+    <div id="letter" aria-live="polite"></div>
+    <button id="sound" type="button" aria-label="聲音開關" aria-pressed="true">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z"/><path class="on" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="off" d="M16 9.500l5 5M21 9.500l-5 5"/></svg>
+    </button>
+  </section>
+  <p id="caption" aria-live="polite"></p>
+  <section id="editor" aria-label="程式碼">
+    <nav id="tabs"></nav>
+    <div id="code"></div>
+    <footer><span id="state">等待執行</span><span id="pos">Ln 1</span></footer>
+    <i id="bar"></i>
+  </section>
+</main>
+<button id="run" type="button"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M7 4.500v15l13-7.500z"/></svg><span>執行</span></button>
+<script src="engine.js"></script>
+<script src="scenes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
